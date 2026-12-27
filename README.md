@@ -1,6 +1,6 @@
 # 
 
-<b>Mark Shabanov, Student at <a href="https://www.hive.fi/en/" target="_blank" rel="noopener noreferrer">Hive Helsinki</a></b>
+<b>Mark Shabanov,<a href="https://www.hive.fi/en/" target="_blank" rel="noopener noreferrer">Hive Helsinki</a> Alumni</b>
 
 Proficient in <b>C and C++</b> for mid- and low-level programming, memory management, and OOP. Currently exploring <b>Go, Kotlin, Node.js, TypeScript, and Python. </b>
 
